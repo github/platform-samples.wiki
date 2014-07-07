@@ -1,4 +1,3 @@
-
 Device is: NOT ROOTED
 
            Check OS build tags: Nothing found!
