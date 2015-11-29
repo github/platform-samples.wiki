@@ -1,0 +1,1 @@
+Har lært mye til nå
